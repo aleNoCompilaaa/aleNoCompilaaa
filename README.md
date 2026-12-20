@@ -1,16 +1,25 @@
-in English: 
 ## Hi there 👋
-I am currently learning java in this summer holidays. I got in love of this language while I was studying it on one of my subjects at the university. So now I want to get in depth on this. 
 
-I thought collaborate with some university's projects. In particular I am interested on projects that improve the student's experience in this place. For example some days ago I heard about a project that consist on do a map of the university within info about each classroom and others interest places. I loved that Idea because that kind of thing could was helpful to me when I arrived to my university the first time.    
+I'm a university student currently diving deeper into **Java**. I fell in love with the language in one of my courses, so this summer I'm taking the time to study it in depth.
+
+### 🎯 What I'm looking for
+I want to collaborate on **university projects that improve the student experience**. For example, I recently heard about a project to build an interactive campus map with details about classrooms and other places of interest. I loved the idea: something like that would have helped me a lot when I first arrived at university.
+
+### 🛠️ What I'm learning
+- Java
+- Git & GitHub
+
+### 📂 Projects
+- [JavaCourse](https://github.com/aleNoCompilaaa/JavaCourse): Practice exercises and notes from my Java studies.
+
+### 📩 Let's connect
+- Email: alesicompila@gmail.com
 
 
-You can reach me 📩: alesicompila@gmail.com 
-
-Fun facts 👀: 
-- I love watching the moon. 
-- Walking helps me to calm my mind. 
-- I was Otaku(anime) in big part of my life. Now a days I sometimes watch some chapters of one piece and another ones.
+### 👀 Fun facts
+- I love watching the moon 🌙
+- Walking helps me clear my mind
+- I was an otaku (anime fan) as a teenager. Nowadays, I still watch some *One Piece* episodes and other series from time to time
 
 .
 
@@ -30,18 +39,27 @@ Fun facts 👀:
 
 
 En español
-## ¡Buenas! 👋
-Estoy estudiando el lenguaje de Java porque me gusto mucho cuando lo pude ver en una de mis materias de la universidad. Por eso ahora quiero estudiarlo en profundidad. 
+## ¡Hola! 👋
 
-Pense en colaborar en proyectos de la universidaad. En particular aquellos que ayuden a que los estudiantes tengan una mejor experiencia. Un ejemplo puede ser lo que me contaron hace unos dias; querian hacer una aplicaacion de un mapa de la facultad donde se muestre informacion de cada salon y demas puntos de interes. Eso me hubiera servido la primera vez que llegue aquí . 
+Soy estudiante universitario y actualmente estoy profundizando en **Java**. Me enamoré de este lenguaje cursando una de mis materias, así que este verano me estoy tomando el tiempo de estudiarlo a fondo.
 
-Por acá pueden contactarme 📩: alesicompila@gmail.com 
+### 🎯 Qué estoy buscando
+Quiero colaborar en **proyectos universitarios que mejoren la experiencia de los estudiantes**. Por ejemplo, hace poco me enteré de un proyecto para crear un mapa interactivo del campus, con información sobre las aulas y otros lugares de interés. Me encantó la idea porque algo así me habría ayudado muchísimo cuando llegué por primera vez a la universidad.
 
-Datos curiosos de mi 👀: 
-- Amo quedarme viendo la luna. 
-- Me gusta bastante salir a caminar porque me ayuda a despejarme. 
-- Era un Otaku(anime) gran parte de mi adolecencia. Ahora mismo veo de ves en cuando un capitulo de one piece y uno que otro anime. 
+### 🛠️ Qué estoy aprendiendo
+- Java
+- Git y GitHub
 
+### 📂 Proyectos
+- [JavaCourse](https://github.com/aleNoCompilaaa/JavaCourse): Ejercicios de práctica y apuntes de mis estudios de Java.
+
+### 📩 Contacto
+- Email: [alesicompila@gmail.com](mailto:alesicompila@gmail.com)
+
+### 👀 Datos curiosos
+- Me encanta mirar la luna 🌙
+- Caminar me ayuda a despejar la mente
+- Fui otaku (fan del anime) en mi adolescencia. Hoy en día, todavía miro *One Piece* y algunas otras series de vez en cuando
 <!--
 **aleNoCompilaaa/aleNoCompilaaa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
