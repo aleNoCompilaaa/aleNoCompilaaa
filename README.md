@@ -1,5 +1,15 @@
+English: 
 ## Hi there 👋
+I am currently learning java in this summer holidays. I got in love of this language while I was studying it on one of my subjects at the university. So now I want to get in depth on this. 
 
+I thought collaborate with some university's projects. In particular I am interested on projects that improve the student's experience in this place. For example some days ago I heard about a project that consist on do a map of the university within info about each classroom and others interest places. I loved that Idea because that kind of thing could was helpful to me when I arrived to my university the first time.    
+
+
+You can reach me: alesicompila@gmail.com
+
+Fun facts: 
+- I love the moon.. It's so beautiful 
+- I like walk because It's a reset of mind for me. 
 <!--
 **aleNoCompilaaa/aleNoCompilaaa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
